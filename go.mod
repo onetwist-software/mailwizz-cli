@@ -4,7 +4,7 @@ go 1.26.6
 
 require (
 	github.com/getkin/kin-openapi v0.152.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	gopkg.in/yaml.v3 v3.0.1
 )
 
